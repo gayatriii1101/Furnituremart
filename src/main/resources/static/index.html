@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FurnitureMart | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">FurnitureMart</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="pages/cart.html">Cart</a>
+    <a href="pages/orders.html">Orders</a>
+    <a href="pages/login.html">Login</a>
+    <a href="pages/admin.html">Admin</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Luxury Furniture For Modern Homes</h1>
+    <p>Shop premium sofas, beds, tables, chairs and home furniture.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="features">
+  <div>🚚 Free Delivery</div>
+  <div>💳 Secure Payment</div>
+  <div>⭐ Premium Quality</div>
+  <div>📞 24/7 Support</div>
+</section>
+
+<section class="product-section" id="products">
+  <h2>Our Products</h2>
+
+  <div class="filters">
+    <input type="text" id="searchInput" placeholder="Search furniture...">
+    <button onclick="searchProducts()">Search</button>
+    <button onclick="loadProducts()">Show All</button>
+  </div>
+
+  <div id="productContainer" class="product-grid"></div>
+</section>
+
+<footer>
+  <p>© 2026 FurnitureMart. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
